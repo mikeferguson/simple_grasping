@@ -2,8 +2,8 @@
 Changelog for package simple_grasping
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+0.6.1 (2026-12-13)
+------------------
 * update the includes for tf2_ros (`#24 <https://github.com/mikeferguson/simple_grasping/issues/24>`_)
 * add CI for lyrical (`#23 <https://github.com/mikeferguson/simple_grasping/issues/23>`_)
 * Contributors: Michael Ferguson
