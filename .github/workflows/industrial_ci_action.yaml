@@ -23,7 +23,7 @@ jobs:
         env:
           - {ROS_DISTRO: lyrical, ROS_REPO: main}
           - {ROS_DISTRO: lyrical, ROS_REPO: testing}
-          - {ROS_DISTRO: rolling, ROS_REPO: main}
+          - {ROS_DISTRO: rolling, ROS_REPO: testing}
     runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@v1
